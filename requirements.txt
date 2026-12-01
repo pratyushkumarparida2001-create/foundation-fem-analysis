@@ -1,0 +1,6 @@
+streamlit
+openseespy
+numpy
+pandas
+matplotlib
+openpyxl
