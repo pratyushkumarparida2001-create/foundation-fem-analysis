@@ -1,6 +1,8 @@
-streamlit
-openseespy
-numpy
-pandas
-matplotlib
-openpyxl
+# Use Python 3.12 for the OpenSeesPy 3.8.0.0 Linux wheels.
+streamlit==1.68.0
+openseespy==3.8.0.0
+numpy>=2.0,<3.0
+matplotlib>=3.9,<4.0
+pandas>=2.2,<3.0
+scipy>=1.14,<2.0
+openpyxl>=3.1,<4.0
